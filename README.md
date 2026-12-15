@@ -59,3 +59,24 @@ Always learning. Always building. Always improving.
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 
 ---
+## 🚀 Featured Projects
+
+### 🛡️ NetSentry
+Python-based Network Intrusion Detection System.
+- Network traffic analysis.
+- Port scan and suspicious activity detection.
+- Live monitoring API and SOC dashboard.
+[View Repository](https://github.com/abdullahnabil308-stack/NetSentry)
+
+### 🤖 SENTINEL AI X
+Defensive SOC platform focused on security monitoring and incident management.
+- Evidence-linked security alerts.
+- Incident management architecture.
+[View Repository](https://github.com/abdullahnabil308-stack/SENTINEL-AI-X)
+
+### 🏠 Smart Home Automation
+Java-based Smart Home Automation System using OOP.
+- Device management.
+- Scheduling and automation modes.
+- Activity logging.
+[View Repository](https://github.com/abdullahnabil308-stack/SmartHome-Automation-Java)
